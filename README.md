@@ -60,3 +60,7 @@ npm run dev
 ```
 
 Open **http://localhost:5173** to access the application.
+
+## Live demo
+
+https://client-phi-eight-85.vercel.app
